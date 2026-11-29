@@ -1,6 +1,7 @@
 # LinBPQ Node and Tools
 
-This repository collects software and hardware experiments for a simple LinBPQ node. The reference setup is HA2ZB-3, a Mercury HF BBS running on a Raspberry Pi 3B with Debian 13.
+This repository collects software and hardware experiments for a simple LinBPQ node.
+The reference setup is HA2ZB-5, a Mercury HF node running on a Raspberry Pi 3B with Debian 13.
 
 ## Setup
 
